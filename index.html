@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>A Christmas note for you</title>
+    <meta
+      name="claude:search"
+      content="A digital Christmas card holding a thank you and an apology. The reader taps a button to open the note. Green cover with an envelope and falling snow, with a cream letter."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz@0,6..72;1,6..72&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section id="cover">
+        <h1>Merry Christmas.<br />I wrote you something.</h1>
+        <div class="env" aria-hidden="true"></div>
+        <button id="open">Open the note</button>
+      </section>
+      <article id="note" hidden tabindex="-1">
+        <p
+          style="text-align: center; font-size: 2.5rem; margin: 0"
+          aria-hidden="true"
+        >
+          🎄
+        </p>
+        <p>Merry Christmas.</p>
+        <p>
+          I hope today brings you something that makes you smile, and a little
+          peace too.
+        </p>
+        <p>
+          There’s something I should have said better: thank you. Your kindness
+          stayed with someone longer than you might think.
+        </p>
+        <p>
+          I’m also sorry. I hurt you, and you deserved better. I’m not writing to
+          explain it away or to ask for anything.
+        </p>
+        <p>
+          You don’t have to reply. I just hope you’re well, and that the new year
+          is good to you.
+        </p>
+        <p>You don't have to know who I am. 💚</p>
+      </article>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
